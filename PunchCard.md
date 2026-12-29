@@ -16,7 +16,8 @@
 
 ## In-game checks pending
 
-- [ ] Clean PC install with frameworks only. Check menu changes and persistence across a restart.
+- [x] Standalone Mod Settings displayed three switches. Apply saved voice off and left text and commentary enabled. The next ride showed a handoff quip.
+- [ ] Broader framework testing, including a restart after changing the settings in-game.
 - [x] Same saved Hoon, standalone with voice off. The strongest departure reference was 0.0752. Two handoffs showed different attributed quips.
 - [ ] Check further cues and other languages, including arrival on separate rides.
 - [ ] Check a stopped queue, prolonged blockage, real clearance, separate blockage and unobstructed light. Confirm a single remark per obstruction.

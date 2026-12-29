@@ -1,6 +1,6 @@
 # Johnny Takes the Wheel
 
-**SilverhandPersonality 0.1.0 · Cyberpunk 2077 PC · experimental**
+**SilverhandPersonality 0.1.0 · Cyberpunk 2077 PC**
 
 Let Johnny comment on a ride while the game drives. Pick a street destination, sit in the driver seat and activate AutoDrive using the game's usual controls. Leave a moment for the departure line. Johnny can also react to a traffic queue, collision, recovered slide, combat, escape, arrival or takeover. The optional independent controller adds passing and route-resumption cues.
 
@@ -15,7 +15,7 @@ This mod only supplies dialogue. It leaves the controls, destination, speed, cam
    - `bin/x64/plugins/cyber_engine_tweaks/mods/SilverhandPersonality/init.lua`
    - `r6/scripts/SilverhandPersonality.reds`
 
-4. Launch the game and check **Mod Settings → Johnny Takes the Wheel**. Leave all three switches on for both voice and text. No new key binding is needed.
+4. Launch the game and check **Mod Settings → Johnny Takes the Wheel**. Leave all three switches on for both voice and text. Click **Apply** after changes. No new key binding is needed.
 
 ## What to expect
 
@@ -27,7 +27,7 @@ This mod only supplies dialogue. It leaves the controls, destination, speed, cam
 
 ## Compatibility and removal
 
-The source mod targeted PC 2.51. This split build has offline tests only. Live playback, input callbacks, localization and compatibility with specific game and framework versions require in-game verification.
+Checked on PC 2.51. One English voice line was verified on departure and two different handoff texts were seen on separate Hoon rides. A motorcycle handoff also showed text with the optional model and handling mods. Other language packs, rare cues and script combinations remain unverified.
 
 **SilverhandAutopilot** may send independent trips. **SilverhandDriverModels** may identify the selected driver. Johnny can speak as himself with V or Johnny selected, or when no model is reported. A different reported driver suppresses the exchange and all Johnny lines. **SilverhandHandling** is independent. None of these siblings is required.
 

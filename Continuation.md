@@ -1,6 +1,6 @@
 # Handoff · 0.1.0
 
-The player source lives entirely in `src/`. The project builds on its own. No old checkout, game files, sibling installation or external service is needed to package it. See Credits.md for provenance. The 0.1.0 ZIP has SHA-256 `788332bc05a6c8eda3956eb20fc4186332428672ac85da16e6f283bb0d71ca5c`. The following live checks postdate its bundled README. The package and runtime are unchanged.
+The player source lives entirely in `src/`. The project builds on its own. No old checkout, game files, sibling installation or external service is needed to package it. See Credits.md for provenance. The original 0.1.0 preview ZIP has SHA-256 `788332bc05a6c8eda3956eb20fc4186332428672ac85da16e6f283bb0d71ca5c`. The following live checks postdate its bundled README. The release candidate below supersedes the preview documentation.
 
 ## Native AutoDrive checks · 2026-12-29
 
@@ -37,3 +37,7 @@ For rollback, follow README.md removal instructions and restore a known working 
 ## Same-car caption control
 
 Standalone 0.1.0, private textcheck01 on PC 2.51. Same Hoon starting save as the voice check. Voice disabled and captions enabled before launch. English departure reference 18b24353 had absolute correlation 0.0752 in a 9.91 s game-only sample versus 0.5298 when enabled. Two successive native AutoDrive handoffs showed different Johnny quips in the HUD. The test did not measure other lines or localization. The private audio buffer was removed. No change to the standalone runtime.
+
+## 0.1.0 RC1
+
+On the isolated PC 2.51 install, voice02 verified changing Johnny voice through Mod Settings, clicking Apply and reading the stored settings. The next native ride showed the expected text handoff. The player ZIP contains the same Lua and redscript bytes as the standalone voice and text checks. Release notes and short credits replace preview text. Detailed source attribution lives in Provenance.md. Legacy page and file IDs stay in place. Use a separate Personality listing. No public upload without approval.

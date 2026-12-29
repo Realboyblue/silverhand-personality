@@ -1,27 +1,29 @@
-# Nexus draft · Johnny Takes the Wheel
+# Johnny Takes the Wheel — Personality
 
-**Short description**
+Let Johnny ride along and comment on AutoDrive. Keep V at the wheel or add Johnny’s appearance separately. Expect strong language.
 
-Give native AutoDrive a running commentary from Johnny Silverhand. Hear occasional lines from your installed voice pack or choose text-only quips. No handling changes or visual swap required.
+- Hear short lines from your installed voice pack or choose English text quips.
+- Johnny can react to departures, queues, collisions, combat, recoveries and handoffs.
+- A continuous blockage gets one remark. Calls, other dialogue and cooldowns can suppress a line.
+- The community first-attack exchange is occasional. Text quips can differ from spoken lines.
 
-**Description**
+## Before installing
 
-Mark a street, engage AutoDrive and let Johnny weigh in. He can react to traffic, recovering from a slide, a collision, pursuit and your arrival. A community-suggested V and Johnny exchange can appear when you first attack. Expect strong language.
+- This is the standalone commentary edition. Keep the [legacy combined release](https://www.nexusmods.com/cyberpunk2077/mods/42418) if you want all its features in one package.
+- PC, tested on Cyberpunk 2077 2.51. Install Cyber Engine Tweaks, RED4ext, redscript, Codeware and Mod Settings with their dependencies, including ArchiveXL where required.
+- Quit and disable any combined Project Silverhand installation first. Back up its settings.
+- Extract **Johnny-Takes-the-Wheel-0.1.0.zip** in the game folder.
 
-The game drives as usual. You can add SilverhandAutopilot for independent trip events and passing comments, or SilverhandDriverModels for supported visual choices. Both are optional.
+## Controls and compatibility
 
-**Release status**
+- Set a street waypoint and start native AutoDrive as usual. No new keys.
+- Under **Mod Settings → Johnny Takes the Wheel**, use **Johnny commentary** to toggle the mod. Disable **Johnny voice** and leave **Text quips** on for text only. Click **Apply**.
+- Who’s Driving? and Performance Handling are optional. Another registered driver can mute Johnny. Delamain and passenger rides are excluded.
+- Confirmed an English departure line and two different text handoffs on a Hoon. Also checked motorcycle handoff text with optional companions. Other languages, uncommon exchanges and scene combinations still need testing.
 
-0.1.0 is an experimental PC build. A standalone native AutoDrive test in the Hoon confirmed one English departure line in the game audio. With voice off, two rides in the same Hoon showed different handoff messages. With Driver Models and Handling installed, a text-only motorcycle ride showed Johnny’s handoff message. No Johnny dialogue was attributed to Judy when she was selected. Other voice packs, the first-attack exchange and independent trips still need live testing. The original combined Project Silverhand targeted PC 2.51. Please report your patch, language pack, mod versions, vehicle and the event you observed.
+## Removal and changes
 
-**Install and configure**
+- Stop AutoDrive and quit. Remove only the CET mod folder `bin/x64/plugins/cyber_engine_tweaks/mods/SilverhandPersonality`, `r6/scripts/SilverhandPersonality.reds` and the top-level `SilverhandPersonality` documentation folder.
+- **0.1.0** separates commentary from car control, appearance and handling. Includes the community exchange, speech cooldowns and optional controller events.
 
-Quit the game. Remove any combined Project Silverhand / RoadPilot installation using its instructions. Install compatible versions of Cyber Engine Tweaks, RED4ext, redscript, Codeware and Mod Settings with their dependencies. Extract the ZIP into the game directory. Open Mod Settings → Johnny Takes the Wheel. Switch off Johnny voice for English text only. The text quips may differ from the voice lines. Calls, scenes and cooldowns can keep Johnny quiet.
-
-**Remove**
-
-End the ride and quit. Delete the SilverhandPersonality CET mod folder, `r6/scripts/SilverhandPersonality.reds` and the top-level SilverhandPersonality documentation folder. Preserve shared frameworks.
-
-**Credits**
-
-Thanks to the original Project Silverhand team, community dialogue contributors and framework authors. Source terms and exact credits are in Credits.md. Voice references use your own game installation. No audio is bundled. This is an unofficial fan work and is not approved or endorsed by CD PROJEKT RED.
+Thanks to the Project Silverhand contributors and community. See Credits.md. No audio files included. Unofficial fan project.
