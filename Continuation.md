@@ -33,3 +33,7 @@ The optional `SilverhandDriverModels.getDriver()` returns a registry string. Joh
 Run `python3 test.py`, then `python3 build.py` and `cd dist && sha256sum -c *.sha256`. The test harness needs liblua5.4. Validate actual LuaJIT, game callback timing and Codeware audio through the manual checklist. Record the game, framework and mod versions alongside observed results. Avoid claiming audible playback from a queued ID.
 
 For rollback, follow README.md removal instructions and restore a known working ZIP if available. The original Project Silverhand 0.9.3 is a separate combined installation with its own removal and installation procedure.
+
+## Same-car caption control
+
+Standalone 0.1.0, private textcheck01 on PC 2.51. Same Hoon starting save as the voice check. Voice disabled and captions enabled before launch. English departure reference 18b24353 had absolute correlation 0.0752 in a 9.91 s game-only sample versus 0.5298 when enabled. Two successive native AutoDrive handoffs showed different Johnny quips in the HUD. The test did not measure other lines or localization. The private audio buffer was removed. No change to the standalone runtime.

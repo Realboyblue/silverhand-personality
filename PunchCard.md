@@ -17,7 +17,8 @@
 ## In-game checks pending
 
 - [ ] Clean PC install with frameworks only. Check menu changes and persistence across a restart.
-- [ ] Repeat on the same car with voice on and off. Check further cues and other languages, including arrival and manual takeover on separate rides.
+- [x] Same saved Hoon, standalone with voice off. The strongest departure reference was 0.0752. Two handoffs showed different attributed quips.
+- [ ] Check further cues and other languages, including arrival on separate rides.
 - [ ] Check a stopped queue, prolonged blockage, real clearance, separate blockage and unobstructed light. Confirm a single remark per obstruction.
 - [ ] Check an incidental impact and recovery. Confirm combat and escape if AutoDrive remains engaged. Verify the conditional community reply and its cancellation during calls, scene dialogue, pause, dismount and reload.
 - [ ] Check independent trips with and without each sibling. Verify passing, profile changes, takeover HUD priority, model changes and silence with a different driver.
