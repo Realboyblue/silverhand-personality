@@ -40,4 +40,8 @@ Standalone 0.1.0, private textcheck01 on PC 2.51. Same Hoon starting save as the
 
 ## 0.1.0 RC1
 
-On the isolated PC 2.51 install, voice02 verified changing Johnny voice through Mod Settings, clicking Apply and reading the stored settings. The next native ride showed the expected text handoff. The player ZIP contains the same Lua and redscript bytes as the standalone voice and text checks. Release notes and short credits replace preview text. Detailed source attribution lives in Provenance.md. Legacy page and file IDs stay in place. Use a separate Personality listing. No public upload without approval.
+On the isolated PC 2.51 install, voice02 verified changing Johnny voice through Mod Settings, clicking Apply and reading the stored settings. The next native ride showed the expected text handoff. The player ZIP contains the same Lua and redscript bytes as the standalone voice and text checks. Release notes and short credits replace preview text. Detailed source attribution lives in Provenance.md. Legacy page and file IDs stay in place. Use a separate Personality listing.
+
+## Released on Nexus
+
+[Beta 0.1.0](https://www.nexusmods.com/cyberpunk2077/mods/42825), file 197841, tag `v0.1.0-rc.1`, source `74a92aa106`. Verified the public ZIP against the build. See [release checksums](Releases.md). Keep GitHub private.

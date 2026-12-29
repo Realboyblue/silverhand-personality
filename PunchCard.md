@@ -24,3 +24,7 @@
 - [ ] Check an incidental impact and recovery. Confirm combat and escape if AutoDrive remains engaged. Verify the conditional community reply and its cancellation during calls, scene dialogue, pause, dismount and reload.
 - [ ] Check independent trips with and without each sibling. Verify passing, profile changes, takeover HUD priority, model changes and silence with a different driver.
 - [ ] Quit, remove only the listed files and verify vanilla controls and speech. Reinstall the previous build to test rollback.
+
+## Released on Nexus
+
+[Beta 0.1.0](https://www.nexusmods.com/cyberpunk2077/mods/42825), file 197841, tag `v0.1.0-rc.1`, source `74a92aa106`. Verified the public ZIP against the build. See [release checksums](Releases.md). Keep GitHub private.
