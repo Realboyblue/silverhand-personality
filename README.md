@@ -1,0 +1,40 @@
+# Johnny Takes the Wheel
+
+**SilverhandPersonality 0.1.0 · Cyberpunk 2077 PC · experimental**
+
+Let Johnny comment on a ride while the game drives. Pick a street destination, sit in the driver seat and activate AutoDrive using the game's usual controls. Leave a moment for the departure line. Johnny can also react to a traffic queue, collision, recovered slide, combat, escape, arrival or takeover. The optional independent controller adds passing and route-resumption cues.
+
+This mod only supplies dialogue. It leaves the controls, destination, speed, camera, handling and visible driver alone. It works on its own with native AutoDrive. Delamain and passenger rides are excluded. No recording, save edits, external service or network access.
+
+## Installation
+
+1. Quit the game and keep a backup of the last working mod install. Remove the old combined Project Silverhand / RoadPilot package first using its own instructions. Its built-in voice layer can double up with this one.
+2. Install compatible PC releases of [Cyber Engine Tweaks](https://www.nexusmods.com/cyberpunk2077/mods/107), [RED4ext](https://www.nexusmods.com/cyberpunk2077/mods/2380), [redscript](https://www.nexusmods.com/cyberpunk2077/mods/1511), [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780) and [Mod Settings](https://www.nexusmods.com/cyberpunk2077/mods/4885), with their dependencies. The original release also used [ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/4198) for Mod Settings. Install the game's voice pack for your audio language.
+3. Extract the ZIP in the Cyberpunk 2077 folder containing `bin` and `r6`. Merge directories. Check both runtime paths.
+
+   - `bin/x64/plugins/cyber_engine_tweaks/mods/SilverhandPersonality/init.lua`
+   - `r6/scripts/SilverhandPersonality.reds`
+
+4. Launch the game and check **Mod Settings → Johnny Takes the Wheel**. Leave all three switches on for both voice and text. No new key binding is needed.
+
+## What to expect
+
+- **Johnny commentary** controls the whole layer. **Johnny voice** allows short lines from 22 game dialogue IDs. Switch it off for text only. **Text quips** controls English HUD messages, including the two-part community exchange. These are alternative lines and may differ from speech.
+- Cooldowns leave six seconds after departure and twelve after other cues. Spoken lines have a separate 22–37 second interval. Short rides can be quiet. Game status messages can replace text in the same HUD slot.
+- A slow queue with an obstacle ahead gets at most one remark until three seconds of movement. Independent trips use their controller's blocked and clear signals. A traffic light, vehicle size or road grade can fool the native check.
+- The first attack detected per trip has a one-in-four chance of a V/Johnny text exchange when clear to speak. It includes strong language. The reply takes about four seconds and the exchange has a three-minute cooldown.
+- Calls, dialogue choices, scene flags, pause and other subtitles can suppress or interrupt lines. The game may accept a voice cue without playing audible audio. For missing speech, check Codeware and the installed language pack, then try text only. Check CET and redscript logs if the menu is missing. A failed settings registration leaves the defaults enabled.
+
+## Compatibility and removal
+
+The source mod targeted PC 2.51. This split build has offline tests only. Live playback, input callbacks, localization and compatibility with specific game and framework versions require in-game verification.
+
+**SilverhandAutopilot** may send independent trips. **SilverhandDriverModels** may identify the selected driver. Johnny can speak as himself with V or Johnny selected, or when no model is reported. A different reported driver suppresses the exchange and all Johnny lines. **SilverhandHandling** is independent. None of these siblings is required.
+
+To uninstall, end AutoDrive and quit fully. Remove the two runtime files above, the now-empty CET mod folder and the top-level `SilverhandPersonality/` documentation folder. Leave frameworks and other mods in place. For rollback, unpack your previous ZIP after removing this version. To return to vanilla commentary, leave this mod uninstalled.
+
+## Source build
+
+Run `python3 test.py` with the Lua 5.4 shared library installed, then `python3 build.py`. The build uses only Python's standard library and writes a ZIP and SHA-256 sidecar under `dist/`. Verify with `cd dist && sha256sum -c *.sha256`. See Credits.md for source and permissions.
+
+This is an unofficial fan work and is not approved or endorsed by CD PROJEKT RED.
