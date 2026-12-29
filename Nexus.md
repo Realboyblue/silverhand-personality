@@ -6,13 +6,13 @@ Give native AutoDrive a running commentary from Johnny Silverhand. Hear occasion
 
 **Description**
 
-Mark a street, engage AutoDrive and let Johnny weigh in. He can react to traffic, a rough landing after a slide, a collision, pursuit and your arrival. A community-suggested V and Johnny exchange can appear when you first attack. Expect strong language.
+Mark a street, engage AutoDrive and let Johnny weigh in. He can react to traffic, recovering from a slide, a collision, pursuit and your arrival. A community-suggested V and Johnny exchange can appear when you first attack. Expect strong language.
 
 The game drives as usual. You can add SilverhandAutopilot for independent trip events and passing comments, or SilverhandDriverModels for supported visual choices. Both are optional.
 
 **Release status**
 
-0.1.0 is an experimental PC build. Its Lua behaviour and packaging have been checked offline. In-game audio, callbacks, localization and framework compatibility still need verification. The original combined Project Silverhand targeted PC 2.51. Please report your patch, language pack, mod versions, vehicle and the event you observed.
+0.1.0 is an experimental PC build. A standalone native AutoDrive test in the Hoon confirmed one English departure line in the game audio. With Driver Models and Handling installed, a text-only motorcycle ride showed Johnny’s handoff message. No Johnny dialogue was attributed to Judy when she was selected. Other voice packs, the first-attack exchange and independent trips still need live testing. The original combined Project Silverhand targeted PC 2.51. Please report your patch, language pack, mod versions, vehicle and the event you observed.
 
 **Install and configure**
 

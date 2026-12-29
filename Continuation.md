@@ -1,6 +1,12 @@
 # Handoff · 0.1.0
 
-The player source lives entirely in `src/`. The project builds on its own. No old checkout, game files, sibling installation or external service is needed to package it. See Credits.md for provenance. The current ZIP is an offline candidate. PunchCard.md separates completed checks and open live work.
+The player source lives entirely in `src/`. The project builds on its own. No old checkout, game files, sibling installation or external service is needed to package it. See Credits.md for provenance. The 0.1.0 ZIP has SHA-256 `788332bc05a6c8eda3956eb20fc4186332428672ac85da16e6f283bb0d71ca5c`. The following live checks postdate its bundled README. The package and runtime are unchanged.
+
+## Native AutoDrive checks · 2026-12-29
+
+- Standalone on the Hoon, redscript compiled and the isolated game output matched English departure cue `18b24353` at 1.912 s with correlation −0.5298. The absolute value exceeded the historical 0.25 threshold. This confirms one departure cue in game output.
+- A motorcycle trial with SilverhandDriverModels and SilverhandHandling used text only. The opening voice comparison had absolute correlation at most 0.065. The handoff screenshot showed “Johnny Silverhand | All yours, V.” in the existing HUD. The test with Judy selected showed no Johnny dialogue attributed to Judy.
+- Retain the existing AutoDrive warning path for text. The handoff observation does not establish visibility for every quip or simultaneous HUD warning. Other voice packs, the rest of the line pool, the community exchange and independent trips still need separate live checks. See PunchCard.md.
 
 ## Integration contract
 

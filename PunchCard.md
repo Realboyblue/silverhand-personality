@@ -8,10 +8,16 @@
 - [x] Exercise interruption, delayed reply, first-attack limit, cooldown, disabled commentary, mismatched audio ID, alternate drivers and model teardown.
 - [x] Verify a reproducible five-file release, byte equality with source and a matching checksum via `python3 test.py`. Lua 5.4 stubs exercise the packaged script after converting only the LuaJIT integer suffixes.
 
+## Observed in game · 2026-12-29
+
+- [x] Standalone redscript compilation and native AutoDrive departure in the Hoon. English voice cue `18b24353` matched the game output at 1.912 s, with correlation −0.5298.
+- [x] Motorcycle with SilverhandDriverModels and SilverhandHandling, voice off. No confident English departure match (absolute correlation ≤ 0.065). The handoff HUD read “Johnny Silverhand | All yours, V.”
+- [x] With Judy selected, no Johnny line was attributed to her during the observed trial.
+
 ## In-game checks pending
 
-- [ ] Clean PC install with frameworks only. Verify redscript compilation, CET startup, menu changes and persistence across a restart.
-- [ ] Use a parked owned car and a reachable street pin. Observe native controls and departure. Confirm actual audio and localized pack, then repeat with voice off. Check arrival and manual takeover on separate rides.
+- [ ] Clean PC install with frameworks only. Check menu changes and persistence across a restart.
+- [ ] Repeat on the same car with voice on and off. Check further cues and other languages, including arrival and manual takeover on separate rides.
 - [ ] Check a stopped queue, prolonged blockage, real clearance, separate blockage and unobstructed light. Confirm a single remark per obstruction.
 - [ ] Check an incidental impact and recovery. Confirm combat and escape if AutoDrive remains engaged. Verify the conditional community reply and its cancellation during calls, scene dialogue, pause, dismount and reload.
 - [ ] Check independent trips with and without each sibling. Verify passing, profile changes, takeover HUD priority, model changes and silence with a different driver.
