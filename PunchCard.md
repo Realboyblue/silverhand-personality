@@ -31,7 +31,7 @@
 
 ## Community work
 
-- [x] Review all Git history through `1d53806` and retain original credits. See [audit notes](Continuation.md#community-maintenance).
+- [x] COMM-01 · [Public source](https://github.com/Realboyblue/silverhand-personality) verified without signing in. The audited commit [`6f97273`](https://github.com/Realboyblue/silverhand-personality/commit/6f972739600c3f48a55d81a3b9381b649ae7ff2b) matched public `main`. [Evidence](Continuation.md#community-maintenance).
 - [x] Add [MIT terms](LICENSE), [contributor instructions](CONTRIBUTING.md), Nexus and extension links.
 - [x] Open the three labeled tasks below in [GitHub Issues](https://github.com/Realboyblue/silverhand-personality/issues).
 - [ ] [Translate English quips](https://github.com/Realboyblue/silverhand-personality/issues/1) · good first issue
