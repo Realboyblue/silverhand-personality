@@ -32,10 +32,12 @@
 ## Community work
 
 - [x] COMM-01 · [Public source](https://github.com/Realboyblue/silverhand-personality) verified without signing in. The audited commit [`6f97273`](https://github.com/Realboyblue/silverhand-personality/commit/6f972739600c3f48a55d81a3b9381b649ae7ff2b) matched public `main`. [Evidence](Continuation.md#community-maintenance).
-- [x] Add [MIT terms](LICENSE), [contributor instructions](CONTRIBUTING.md), Nexus and extension links.
-- [x] Open the three labeled tasks below in [GitHub Issues](https://github.com/Realboyblue/silverhand-personality/issues).
+- [x] COMM-02 · Publish [MIT terms](LICENSE) for original project work and retain required notices.
+- [x] COMM-03 · Document building, installation, testing and extensions in [the contribution guide](CONTRIBUTING.md). Issues and pull requests are open.
+- [x] COMM-04 · Verify source and issue links and matching MIT permissions on the [Nexus listing](https://www.nexusmods.com/cyberpunk2077/mods/42825).
+- [x] COMM-05 · Open the three labeled tasks below in [GitHub Issues](https://github.com/Realboyblue/silverhand-personality/issues).
 - [ ] [Translate English quips](https://github.com/Realboyblue/silverhand-personality/issues/1) · good first issue
 - [ ] [React to a cleared queue](https://github.com/Realboyblue/silverhand-personality/issues/2) · help wanted
 - [ ] [Design a personality pack API](https://github.com/Realboyblue/silverhand-personality/issues/3) · help wanted
 
-Review new issues and pull requests during maintenance. Close a task when its reported result has been checked.
+- [ ] COMM-06 · Review issues and pull requests during maintenance. Welcome better approaches on technical merit, keep required notices and validate before merging or publishing.

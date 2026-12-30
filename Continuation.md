@@ -53,3 +53,7 @@ On the isolated PC 2.51 install, voice02 verified changing Johnny voice through 
 Unauthenticated [repository metadata](https://api.github.com/repos/Realboyblue/silverhand-personality) returned HTTP 200, public visibility, MIT, forks allowed, issues and pull requests enabled, and pull request creation set to `all`. Anonymous reads of the license, `main`, issues and pull requests also returned HTTP 200. Public `main` matched the audited commit. Issues 1–3 were open and there were no open pull requests at verification.
 
 Review [issues](https://github.com/Realboyblue/silverhand-personality/issues) and [pull requests](https://github.com/Realboyblue/silverhand-personality/pulls) during maintenance. Use [the contribution guide](CONTRIBUTING.md) and link results in [PunchCard.md](PunchCard.md#community-work). Retest behavior before accepting a gameplay change and verify a tagged package before publishing. Preserve `v0.1.0-rc.1` for release comparisons.
+
+## COMM-04 · 2026-12-29
+
+Reloaded the [Nexus listing](https://www.nexusmods.com/cyberpunk2077/mods/42825) after saving. Verified both destination URLs for the repository and issue tracker. The expanded permissions matched the complete MIT notice after normalizing whitespace. Game and third-party rights remain separate. The [legacy listing](https://www.nexusmods.com/cyberpunk2077/mods/42418) links all three modular releases and all four repositories. The downloads are unchanged.
