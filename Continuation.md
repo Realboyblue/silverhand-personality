@@ -1,5 +1,7 @@
 # Handoff · 0.1.0
 
+[Silverhand Autonomous Driver](https://www.nexusmods.com/cyberpunk2077/mods/42838) is a separate experimental alpha. Keep native AutoDrive independent and route controller reports to its [source and issues](https://github.com/Realboyblue/silverhand-autopilot).
+
 The player source lives entirely in `src/`. The project builds on its own. No old checkout, game files, sibling installation or external service is needed to package it. See Credits.md for provenance. The original 0.1.0 preview ZIP has SHA-256 `788332bc05a6c8eda3956eb20fc4186332428672ac85da16e6f283bb0d71ca5c`. The following live checks postdate its bundled README. The release candidate below supersedes the preview documentation.
 
 ## Native AutoDrive checks · 2026-12-29

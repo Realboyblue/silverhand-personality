@@ -1,5 +1,7 @@
 # Johnny Takes the Wheel · 0.1.0
 
+- [x] Link the optional [Silverhand Autonomous Driver](https://www.nexusmods.com/cyberpunk2077/mods/42838) alpha and its [source and issues](https://github.com/Realboyblue/silverhand-autopilot). No change to this mod’s downloads.
+
 ## Verified offline
 
 - [x] Extract the 22 original unique voice identifiers, text quips and 0.9.3 community exchange without bundling recordings.
