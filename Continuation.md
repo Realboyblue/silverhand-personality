@@ -44,4 +44,10 @@ On the isolated PC 2.51 install, voice02 verified changing Johnny voice through 
 
 ## Released on Nexus
 
-[Beta 0.1.0](https://www.nexusmods.com/cyberpunk2077/mods/42825), file 197841, tag `v0.1.0-rc.1`, source `74a92aa106`. Verified the public ZIP against the build. See [release checksums](Releases.md). Keep GitHub private.
+[Beta 0.1.0](https://www.nexusmods.com/cyberpunk2077/mods/42825), file 197841, tag `v0.1.0-rc.1`, source `74a92aa106`. Verified the public ZIP against the build. See [release checksums](Releases.md).
+
+## Community maintenance
+
+The pre-publication review through `1d53806` covered every remote branch and tag, including 5 commits, 2 annotated tags and 29 file versions. Git integrity checks and object scans found only text files. We checked paths, metadata, credentials, personal data, save files, telemetry, bundled assets and source permissions. No restricted material was identified. The original code is available under [MIT](LICENSE). Keep the upstream credits and third-party terms intact.
+
+Review [issues](https://github.com/Realboyblue/silverhand-personality/issues) and [pull requests](https://github.com/Realboyblue/silverhand-personality/pulls) during maintenance. Use [the contribution guide](CONTRIBUTING.md) and link results in [PunchCard.md](PunchCard.md#community-work). Retest behavior before accepting a gameplay change and verify a tagged package before publishing. Preserve `v0.1.0-rc.1` for release comparisons.

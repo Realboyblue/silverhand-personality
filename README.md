@@ -1,5 +1,7 @@
 # Johnny Takes the Wheel
 
+[Download 0.1.0 on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/42825) · [Open issues](https://github.com/Realboyblue/silverhand-personality/issues) · [Contribute](CONTRIBUTING.md) · [CET trip events](Continuation.md#integration-contract)
+
 **SilverhandPersonality 0.1.0 · Cyberpunk 2077 PC**
 
 Let Johnny comment on a ride while the game drives. Pick a street destination, sit in the driver seat and activate AutoDrive using the game's usual controls. Leave a moment for the departure line. Johnny can also react to a traffic queue, collision, recovered slide, combat, escape, arrival or takeover. The optional independent controller adds passing and route-resumption cues.
@@ -35,6 +37,14 @@ To uninstall, end AutoDrive and quit fully. Remove the two runtime files above, 
 
 ## Source build
 
+To reproduce the [published ZIP](Releases.md), build from the exact `v0.1.0-rc.1` tag. Later edits to packaged documentation change the ZIP checksum.
+
 Run `python3 test.py` with the Lua 5.4 shared library installed, then `python3 build.py`. The build uses only Python's standard library and writes a ZIP and SHA-256 sidecar under `dist/`. Verify with `cd dist && sha256sum -c *.sha256`. See Credits.md for source and permissions.
 
 This is an unofficial fan work and is not approved or endorsed by CD PROJEKT RED.
+
+## Community
+
+We welcome forks, translations, original lines and compatible extensions. See [source history](Provenance.md) and the [contribution guide](CONTRIBUTING.md).
+
+You may modify, extend and redistribute the original code under the [MIT License](LICENSE). Keep the copyright and license notices. No extra personal credit is requested. Game assets, recordings and third-party tools remain subject to their owners’ terms.

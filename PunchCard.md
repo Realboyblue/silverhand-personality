@@ -27,4 +27,15 @@
 
 ## Released on Nexus
 
-[Beta 0.1.0](https://www.nexusmods.com/cyberpunk2077/mods/42825), file 197841, tag `v0.1.0-rc.1`, source `74a92aa106`. Verified the public ZIP against the build. See [release checksums](Releases.md). Keep GitHub private.
+[Beta 0.1.0](https://www.nexusmods.com/cyberpunk2077/mods/42825), file 197841, tag `v0.1.0-rc.1`, source `74a92aa106`. Verified the public ZIP against the build. See [release checksums](Releases.md).
+
+## Community work
+
+- [x] Review all Git history through `1d53806` and retain original credits. See [audit notes](Continuation.md#community-maintenance).
+- [x] Add [MIT terms](LICENSE), [contributor instructions](CONTRIBUTING.md), Nexus and extension links.
+- [x] Open the three labeled tasks below in [GitHub Issues](https://github.com/Realboyblue/silverhand-personality/issues).
+- [ ] [Translate English quips](https://github.com/Realboyblue/silverhand-personality/issues/1) · good first issue
+- [ ] [React to a cleared queue](https://github.com/Realboyblue/silverhand-personality/issues/2) · help wanted
+- [ ] [Design a personality pack API](https://github.com/Realboyblue/silverhand-personality/issues/3) · help wanted
+
+Review new issues and pull requests during maintenance. Close a task when its reported result has been checked.
