@@ -60,8 +60,8 @@ Install only the features you want. Keep one driving controller and one handling
 | [Who's Driving?](https://www.nexusmods.com/cyberpunk2077/mods/42823) | Driver appearance and seating | Optional. Use one camera and seat replacement. |
 | [Johnny Personality](https://www.nexusmods.com/cyberpunk2077/mods/42825) | Trip dialogue | Optional. Works with native AutoDrive. |
 | [Performance Handling](https://www.nexusmods.com/cyberpunk2077/mods/42826) | Assists native handling | Choose this or Vehicle Dynamics. |
-| Silverhand Vehicle Dynamics | Experimental Jolt-based driving forces | In development. Keep Performance Handling and other vehicle force writers disabled. |
-| [Autonomous Driver](https://www.nexusmods.com/cyberpunk2077/mods/42838) | Experimental Linux/Proton route planning and control | Start with stock handling. Performance Handling is optional. Pairing with Vehicle Dynamics is still under test. |
+| [Vehicle Dynamics](https://www.nexusmods.com/cyberpunk2077/mods/43006) · [source](https://github.com/Realboyblue/silverhand-vehicle-dynamics) | Jolt hybrid beta for five player cars | For manual driving. Remove Performance Handling and other force writers first. |
+| [Autonomous Driver](https://www.nexusmods.com/cyberpunk2077/mods/42838) | Experimental Linux/Proton route planning and control | Start with stock handling. Performance Handling is optional. Keep the public driver separate from Vehicle Dynamics. Only a private pair has been tested. |
 | Night City Proving Grounds | Standalone driving and test course | In development for stock driving. No Silverhand controller required. |
 | [Original Johnny Takes the Wheel](https://www.nexusmods.com/cyberpunk2077/mods/42418) | Legacy combined release | Keep it in a separate profile. |
 | Night City Traffic Intelligence | Ambient traffic research | Deferred. No dependency. |
