@@ -1,5 +1,7 @@
 # Johnny Takes the Wheel
 
+[Watch the voice and HUD demo with game audio](https://github.com/Realboyblue/silverhand-personality/releases/download/v0.1.0-rc.1/Johnny-Takes-the-Wheel-0.1.0-Voice-and-Text.mp4) · [Tagged build and checksums](https://github.com/Realboyblue/silverhand-personality/releases/tag/v0.1.0-rc.1)
+
 Optional controller · [Silverhand Autonomous Driver](https://www.nexusmods.com/cyberpunk2077/mods/42838) · [source and issues](https://github.com/Realboyblue/silverhand-autopilot). This Linux/Proton alpha requires its own host and local lane graph. Native AutoDrive remains supported.
 
 [Download 0.1.0 on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/42825) · [Open issues](https://github.com/Realboyblue/silverhand-personality/issues) · [Contribute](CONTRIBUTING.md) · [CET trip events](Continuation.md#integration-contract)
